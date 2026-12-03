@@ -56,6 +56,8 @@ The report contains **3 pages**: **Home page**, **Sales Dashboard** and **Order 
 </div>
 The landing page of the report, with an image and buttons to move to the other pages.
 
+<img width="545" height="330" alt="image" src="https://github.com/user-attachments/assets/6fe1b976-46cb-46a0-a3ca-021aa2c09047" />
+
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1500&color=F0ABFC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=2.+Sales+Dashboard" alt="Sales Dashboard"/>
 </div>
