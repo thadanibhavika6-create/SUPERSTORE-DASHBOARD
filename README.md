@@ -1,226 +1,147 @@
 # SUPERSTORE-DASHBOARD
 
-<div align="center">
+<!-- ===================== ANIMATED HEADER BANNER ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=230&section=header&text=Superstore%20Sales%20Dashboard&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Power%20BI%20%7C%20Data%20Analytics%20%7C%20Business%20Intelligence&descSize=18&descAlignY=60" alt="Header Banner"/>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=240&section=header&text=Superstore%20Sales%20Dashboard&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Built%20with%20Power%20BI&descSize=22&descAlignY=58" alt="Superstore Sales Dashboard"/>
+<!-- ===================== LIVE TYPING HEADING ===================== -->
+<h1 align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=800&color=F2C811&center=true&vCenter=true&width=700&height=60&lines=📊+Welcome+to+My+Power+BI+Project;🛒+Superstore+Sales+Analysis;💡+Turning+Raw+Data+into+Insights" alt="Typing Heading"/>
+  </a>
+</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F0ABFC&center=true&vCenter=true&width=750&height=50&lines=Interactive+Power+BI+Sales+Dashboard;Track+Sales%2C+Profit%2C+Discount+and+Quantity;Explore+by+Category+and+Region;From+raw+data+to+powerful+insights" alt="Typing animation"/>
+<!-- ===================== LIVE TYPING LINES ===================== -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=00D1B2&center=true&vCenter=true&width=700&height=50&lines=Interactive+dashboards+with+real+business+KPIs...;Track+Sales,+Profit,+Quantity+%26+Discount+at+a+glance...;Explore+performance+by+Category+and+Region...;Built+with+❤️+using+Microsoft+Power+BI" alt="Typing Lines"/>
+  </a>
+</p>
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-7E22CE?style=for-the-badge)
-![Data Visualization](https://img.shields.io/badge/Data%20Visualization-E879F9?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+<p align="center">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/DAX-FF6B6B?style=for-the-badge&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data%20Visualization-6C5CE7?style=for-the-badge&logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Completed-2ECC71?style=for-the-badge" />
+</p>
 
-<img src="screenshots/dashboard-hero.png" alt="Superstore Sales Dashboard preview" width="100%"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Pages-3-0984E3?style=flat-square" />
+  <img src="https://img.shields.io/badge/KPIs-4-E17055?style=flat-square" />
+  <img src="https://img.shields.io/badge/Dataset-Sample%20Superstore-00B894?style=flat-square" />
+  <img src="https://img.shields.io/badge/Made%20with-%E2%9D%A4-FD79A8?style=flat-square" />
+</p>
 
-</div>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
----
+## 📌 About The Project
 
-<a name="toc"></a>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Table%20of%20Contents&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Table of Contents"/>
-</div>
+This project is an **interactive Power BI dashboard** built on the popular **Sample Superstore** dataset. It helps business users quickly understand **sales performance, profitability and customer orders**, and supports data-driven decisions through clean visuals and slicers.
 
-- [Overview](#overview)
-- [Dataset](#dataset)
-- [Dashboard Pages](#pages)
-- [Key Metrics (KPIs)](#kpis)
-- [Visuals Used](#visuals)
-- [Interactivity](#interactivity)
-- [Design & Theme](#design)
-- [Screenshots](#screenshots)
-- [How to Open This Project](#how-to-open)
-- [Project Structure](#structure)
-- [Tools & Skills](#tools)
-- [Author](#author)
-
----
-
-<a name="overview"></a>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Overview&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Overview"/>
-</div>
-
-This project is an interactive **Sales Dashboard built in Microsoft Power BI** using the popular **Superstore** sample dataset.
-
-It helps a business user answer questions like:
-
-- 💰 How much **revenue** and **profit** are we generating?
-- 🛒 Which **product categories** sell the most?
-- 🌍 Which **regions** are the most (and least) profitable?
-- 🏷️ How do **discounts** and **quantity sold** look overall?
-- 📦 What do the individual **orders** look like (customer, category, sub-category, ship date)?
-
-The report has a bold **purple-magenta theme** with a clean, easy-to-read layout.
+> 🎯 **Goal:** Convert raw retail data into clear, actionable insights.
 
 ---
 
-<a name="dataset"></a>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Dataset&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Dataset"/>
-</div>
+## ✨ Key Features
 
-| Detail | Info |
-| --- | --- |
-| **Source** | Sample – Superstore dataset |
-| **Table name in model** | `Sample - Superstore (2)` |
-| **Fields used** | Sales, Profit, Quantity, Discount, Category, Sub Category, Region, Customer Name, Order Number, Shipping Date, Ship Mode |
-
-> 🔎 A report-level filter on **Ship Mode** is applied (*Second Class* and *Standard Class*), so the numbers shown reflect those two shipping modes.
+| 🔹 Feature | 📝 Description |
+|-----------|----------------|
+| 🏠 **Home Page** | Clean landing page with navigation buttons to move between report pages |
+| 📈 **Sales Dashboard** | KPI cards, bar charts, region table and category slicer |
+| 🧾 **Order Details** | Detailed table of orders with customer, category, sales, profit and quantity |
+| 🎛️ **Interactive Slicer** | Filter the entire dashboard by **Category** |
+| 🎨 **Custom Design** | Custom icons, images and a themed layout (1920×1080) |
 
 ---
 
-<a name="pages"></a>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Dashboard%20Pages&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Dashboard Pages"/>
-</div>
+## 📊 Dashboard Pages
 
-The report contains **2 pages**:
+### 🏠 1. Home Page
+Landing page with navigation buttons to jump to the Sales Dashboard and Order Details.
 
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1500&color=F0ABFC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=1.+Sales+Dashboard" alt="Sales Dashboard"/>
-</div>
-The main analytics page, titled **"Superstore Sales Dashboard"**. It has 4 KPI cards, a **Category** slicer, a **Region** slicer, and two bar charts (**Sum of Sales by Category** and **Sum of Profit by Region**).
+### 📈 2. Sales Dashboard
+| KPI | Description |
+|-----|-------------|
+| 💰 **Sales** | Total revenue generated |
+| 📦 **Quantity** | Total units sold |
+| 💹 **Profit** | Total profit earned |
+| 🏷️ **Discount** | Discount offered across orders |
 
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1500&color=F0ABFC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=2.+Order+Details" alt="Order Details"/>
-</div>
-A detailed, order-level page with a large table so you can drill into individual transactions.
+**Visuals included:**
+- 📊 **Sales by Category** (Clustered Bar Chart)
+- 🌍 **Profit by Region** (Clustered Bar Chart)
+- 🗺️ **Region Table**
+- 🎚️ **Category Slicer**
 
----
-
-<a name="kpis"></a>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Key%20Metrics%20(KPIs)&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Key Metrics (KPIs)"/>
-</div>
-
-| KPI Card | Based on | Value |
-| --- | --- | --- |
-| 💵 **Total Sale** | Sum of `Sales` | **1.50M** |
-| 📈 **Total Profit** | Sum of `Profit` | **178.57K** |
-| 📦 **Total Quantity** | Sum of `Quantity` | **25K** |
-| 🏷️ **Average of Discount** | Average of `Discount` | **0.16** |
+### 🧾 3. Order Details
+A detailed table view with **Order Number, Customer Name, Category, Sub-Category, Sales, Profit and Quantity**.
 
 ---
 
-<a name="visuals"></a>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Visuals%20Used&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Visuals Used"/>
-</div>
+## 📸 Screenshots
 
-| Visual | What it shows |
-| --- | --- |
-| 📊 **Bar Chart** | **Sum of Sales by Category** (Furniture, Office Supplies, Technology) |
-| 📊 **Bar Chart** | **Sum of Profit by Region** (West 66K, East 50K, South 38K, Central 25K) |
-| 🔢 **Card visuals (x4)** | Total Sale, Total Profit, Total Quantity, Average of Discount |
-| 🎚️ **Slicers (x2)** | **Category** (tile style) and **Region** (list style) |
-| 📋 **Table** | Order details: Category, Sub Category, Customer Name, Order Number, Shipping Date (Year / Quarter / Month / Day), Sales, Profit, Quantity |
+> 📌 *Add your dashboard screenshots in an `images/` folder and update the paths below.*
+
+| Home Page | Sales Dashboard | Order Details |
+|:---------:|:---------------:|:-------------:|
+| ![Home](images/home.png) | ![Dashboard](images/dashboard.png) | ![Orders](images/orders.png) |
 
 ---
 
-<a name="interactivity"></a>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Interactivity&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Interactivity"/>
-</div>
+## 🛠️ Tech Stack
 
-- ✅ **Slicers** for Category and Region: click to filter the whole dashboard page
-- ✅ **Cross-filtering** between visuals (click a bar to highlight related data)
-- ✅ **Page tabs** to switch between *Sales Dashboard* and *Order Details*
-- ✅ **Date hierarchy** (Year → Quarter → Month → Day) in the order table
-
----
-
-<a name="design"></a>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Design%20%26%20Theme&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Design & Theme"/>
-</div>
-
-- **Theme:** Dark purple-to-magenta gradient background, white KPI cards and soft pink bars
-- **Color palette:**
-
-| Color | Hex (approx.) |
-| --- | --- |
-| 🟣 Deep Purple | `#2A0845` |
-| 🔮 Violet | `#7E22CE` |
-| 🌸 Magenta | `#E879F9` |
-| 💗 Soft Pink (bars) | `#E07EC8` |
-| ⬜ White | `#FFFFFF` |
-
-- **Fonts:** Constantia, Segoe UI, Cambria
-- **Canvas sizes:** Order Details `1920 × 1080`, Sales Dashboard `1280 × 720`
+<p>
+  <img src="https://img.shields.io/badge/Microsoft%20Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/DAX-E74C3C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Power%20Query-3498DB?style=flat-square" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
+</p>
 
 ---
 
-<a name="screenshots"></a>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Screenshots&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Screenshots"/>
-</div>
+## 📂 Project Structure
 
-> 📌 *Add your screenshots to a `/screenshots` folder and update the links below.*
-
-| Sales Dashboard | Order Details |
-| :---: | :---: |
-| ![Sales](screenshots/sales-dashboard.png) | ![Orders](screenshots/order-details.png) |
+```bash
+📁 Superstore-PowerBI-Project
+ ┣ 📄 pr1.pbix        # Power BI report file
+ ┣ 📁 images          # Dashboard screenshots
+ ┗ 📄 README.md       # Project documentation
+```
 
 ---
 
-<a name="how-to-open"></a>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=How%20to%20Open%20This%20Project&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="How to Open This Project"/>
-</div>
+## 🚀 How To Use
 
-1. **Download** or clone this repository
+1. **Clone** this repository
    ```bash
    git clone https://github.com/<your-username>/<your-repo-name>.git
    ```
-2. Install **[Power BI Desktop](https://powerbi.microsoft.com/desktop/)** (free, Windows only)
-3. Double-click **`project_1_power_Bi.pbix`** to open it
-4. Use the **page tabs** at the bottom to switch between the pages 🎉
+2. Open **`pr1.pbix`** in **Power BI Desktop**
+3. Explore the pages using the navigation buttons
+4. Use the **Category slicer** to filter the data
 
 ---
 
-<a name="structure"></a>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Project%20Structure&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Project Structure"/>
-</div>
+## 💡 What I Learned
 
-```
-📦 your-repo-name
- ┣ 📄 project_1_power_Bi.pbix     # Power BI report file
- ┣ 📂 screenshots                 # Dashboard screenshots
- ┗ 📄 README.md                   # Project documentation
-```
+- 🧹 Data cleaning and modelling in Power BI
+- 📐 Creating KPI cards and measures using DAX
+- 🎨 Designing a clean, user-friendly dashboard layout
+- 🔗 Adding navigation, slicers and interactivity
 
 ---
 
-<a name="tools"></a>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Tools%20%26%20Skills&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Tools & Skills"/>
-</div>
+## 📬 Connect With Me
 
-- **Microsoft Power BI Desktop**
-- **DAX** (measures & aggregations)
-- **Data modelling & data cleaning**
-- **Dashboard design & storytelling**
-- **Interactive visuals** (slicers, cross-filtering)
+<p align="center">
+  <a href="https://github.com/<your-username>"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/<your-profile>"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:<your-email>"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=FD79A8&center=true&vCenter=true&width=500&lines=⭐+If+you+like+this+project,+give+it+a+star!;Thanks+for+visiting+🙏" alt="Footer Typing"/>
+</p>
 
-<a name="author"></a>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Author&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Author"/>
-</div>
-
-<div align="center">
-
-**Your Name**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-username)
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=F0ABFC&center=true&vCenter=true&width=500&lines=If+you+like+this+project%2C+give+it+a+star!" alt="Star request"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E879F9,100:2A0845&height=120&section=footer" alt="footer"/>
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=120&section=footer" width="100%"/>
