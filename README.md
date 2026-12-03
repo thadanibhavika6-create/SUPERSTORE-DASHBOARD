@@ -159,7 +159,7 @@ Dark purple background with flowing magenta waves, translucent KPI cards with ou
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Author&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Author"/>
 </div>
 
-<p align="center"><b>Your Name</b></p>
+<p align="center"><b>Bhavika Thadani</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
