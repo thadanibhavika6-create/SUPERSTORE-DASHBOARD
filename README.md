@@ -9,8 +9,6 @@
 ![Data Visualization](https://img.shields.io/badge/Data%20Visualization-E879F9?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
 
-<img src="screenshots/dashboard-hero.png" alt="Superstore Sales Dashboard preview" width="100%"/>
-
 </div>
 
 ---
@@ -66,7 +64,7 @@ A detailed, order-level page with a large table so you can drill into individual
 ---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Key%20Metrics%20(KPIs)&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Key Metrics (KPIs)"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Key%20Metrics&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Key Metrics"/>
 </div>
 
 | KPI Card | Based on | Value |
@@ -104,7 +102,7 @@ A detailed, order-level page with a large table so you can drill into individual
 ---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Design%20%26%20Theme&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Design & Theme"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Design%20and%20Theme&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Design and Theme"/>
 </div>
 
 - **Theme:** Dark purple-to-magenta gradient background, white KPI cards and soft pink bars
@@ -127,11 +125,16 @@ A detailed, order-level page with a large table so you can drill into individual
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Screenshots&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Screenshots"/>
 </div>
 
-> 📌 *Add your screenshots to a `/screenshots` folder and update the paths below.*
+Dashboard screenshots will be added soon.
 
-| Sales Dashboard | Order Details |
-| :---: | :---: |
-| <img src="screenshots/sales-dashboard.png" alt="Sales" width="100%"/> | <img src="screenshots/order-details.png" alt="Orders" width="100%"/> |
+<!--
+Jab screenshots upload kar do, ye block uncomment kar dena:
+
+<div align="center">
+<img src="screenshots/sales-dashboard.png" alt="Sales Dashboard" width="48%"/>
+<img src="screenshots/order-details.png" alt="Order Details" width="48%"/>
+</div>
+-->
 
 ---
 
@@ -163,7 +166,7 @@ A detailed, order-level page with a large table so you can drill into individual
 ---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Tools%20%26%20Skills&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Tools & Skills"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Tools%20and%20Skills&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Tools and Skills"/>
 </div>
 
 - **Microsoft Power BI Desktop**
