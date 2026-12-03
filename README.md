@@ -15,27 +15,6 @@
 
 ---
 
-<a name="toc"></a>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Table%20of%20Contents&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Table of Contents"/>
-</div>
-
-- [Overview](#overview)
-- [Dataset](#dataset)
-- [Dashboard Pages](#pages)
-- [Key Metrics (KPIs)](#kpis)
-- [Visuals Used](#visuals)
-- [Interactivity](#interactivity)
-- [Design & Theme](#design)
-- [Screenshots](#screenshots)
-- [How to Open This Project](#how-to-open)
-- [Project Structure](#structure)
-- [Tools & Skills](#tools)
-- [Author](#author)
-
----
-
-<a name="overview"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Overview&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Overview"/>
 </div>
@@ -54,7 +33,6 @@ The report has a bold **purple-magenta theme** with a clean, easy-to-read layout
 
 ---
 
-<a name="dataset"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Dataset&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Dataset"/>
 </div>
@@ -69,7 +47,6 @@ The report has a bold **purple-magenta theme** with a clean, easy-to-read layout
 
 ---
 
-<a name="pages"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Dashboard%20Pages&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Dashboard Pages"/>
 </div>
@@ -88,7 +65,6 @@ A detailed, order-level page with a large table so you can drill into individual
 
 ---
 
-<a name="kpis"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Key%20Metrics%20(KPIs)&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Key Metrics (KPIs)"/>
 </div>
@@ -102,7 +78,6 @@ A detailed, order-level page with a large table so you can drill into individual
 
 ---
 
-<a name="visuals"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Visuals%20Used&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Visuals Used"/>
 </div>
@@ -117,7 +92,6 @@ A detailed, order-level page with a large table so you can drill into individual
 
 ---
 
-<a name="interactivity"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Interactivity&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Interactivity"/>
 </div>
@@ -129,7 +103,6 @@ A detailed, order-level page with a large table so you can drill into individual
 
 ---
 
-<a name="design"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Design%20%26%20Theme&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Design & Theme"/>
 </div>
@@ -150,20 +123,18 @@ A detailed, order-level page with a large table so you can drill into individual
 
 ---
 
-<a name="screenshots"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Screenshots&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Screenshots"/>
 </div>
 
-> 📌 *Add your screenshots to a `/screenshots` folder and update the links below.*
+> 📌 *Add your screenshots to a `/screenshots` folder and update the paths below.*
 
 | Sales Dashboard | Order Details |
 | :---: | :---: |
-| ![Sales](screenshots/sales-dashboard.png) | ![Orders](screenshots/order-details.png) |
+| <img src="screenshots/sales-dashboard.png" alt="Sales" width="100%"/> | <img src="screenshots/order-details.png" alt="Orders" width="100%"/> |
 
 ---
 
-<a name="how-to-open"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=How%20to%20Open%20This%20Project&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="How to Open This Project"/>
 </div>
@@ -172,13 +143,12 @@ A detailed, order-level page with a large table so you can drill into individual
    ```bash
    git clone https://github.com/<your-username>/<your-repo-name>.git
    ```
-2. Install **[Power BI Desktop](https://powerbi.microsoft.com/desktop/)** (free, Windows only)
+2. Install **Power BI Desktop** (free, Windows only)
 3. Double-click **`project_1_power_Bi.pbix`** to open it
 4. Use the **page tabs** at the bottom to switch between the pages 🎉
 
 ---
 
-<a name="structure"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Project%20Structure&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Project Structure"/>
 </div>
@@ -192,7 +162,6 @@ A detailed, order-level page with a large table so you can drill into individual
 
 ---
 
-<a name="tools"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Tools%20%26%20Skills&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Tools & Skills"/>
 </div>
@@ -205,7 +174,6 @@ A detailed, order-level page with a large table so you can drill into individual
 
 ---
 
-<a name="author"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Author&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Author"/>
 </div>
@@ -214,8 +182,8 @@ A detailed, order-level page with a large table so you can drill into individual
 
 **Your Name**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-username)
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=F0ABFC&center=true&vCenter=true&width=500&lines=If+you+like+this+project%2C+give+it+a+star!" alt="Star request"/>
 
