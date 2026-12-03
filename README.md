@@ -49,15 +49,20 @@ The report has a bold **purple-magenta theme** with a clean, easy-to-read layout
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A0845,50:7E22CE,100:E879F9&height=110&section=header&text=Dashboard%20Pages&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Dashboard Pages"/>
 </div>
 
-The report contains **2 pages**:
+The report contains **3 pages**: **Home page**, **Sales Dashboard** and **Order Details**.
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1500&color=F0ABFC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=1.+Sales+Dashboard" alt="Sales Dashboard"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1500&color=F0ABFC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=1.+Home+Page" alt="Home Page"/>
+</div>
+The landing page of the report, with an image and buttons to move to the other pages.
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1500&color=F0ABFC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=2.+Sales+Dashboard" alt="Sales Dashboard"/>
 </div>
 The main analytics page, titled **"Superstore Sales Dashboard"**. It has 4 KPI cards, a **Category** slicer, a **Region** slicer, and two bar charts (**Sum of Sales by Category** and **Sum of Profit by Region**).
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1500&color=F0ABFC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=2.+Order+Details" alt="Order Details"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1500&color=F0ABFC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=3.+Order+Details" alt="Order Details"/>
 </div>
 A detailed, order-level page with a large table so you can drill into individual transactions.
 
@@ -96,7 +101,7 @@ A detailed, order-level page with a large table so you can drill into individual
 
 - ✅ **Slicers** for Category and Region: click to filter the whole dashboard page
 - ✅ **Cross-filtering** between visuals (click a bar to highlight related data)
-- ✅ **Page tabs** to switch between *Sales Dashboard* and *Order Details*
+- ✅ **Page tabs** to switch between *Home page*, *Sales Dashboard* and *Order Details*
 - ✅ **Date hierarchy** (Year → Quarter → Month → Day) in the order table
 
 ---
@@ -117,7 +122,7 @@ A detailed, order-level page with a large table so you can drill into individual
 | ⬜ White | `#FFFFFF` |
 
 - **Fonts:** Constantia, Segoe UI, Cambria
-- **Canvas sizes:** Order Details `1920 × 1080`, Sales Dashboard `1280 × 720`
+- **Canvas size:** all 3 pages `1920 × 1080`
 
 ---
 
