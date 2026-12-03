@@ -159,15 +159,18 @@ Dark purple background with flowing magenta waves, translucent KPI cards with ou
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Author&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Author"/>
 </div>
 
-<div align="center">
+<p align="center"><b>Your Name</b></p>
 
-**Your Name**
+<p align="center">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</p>
 
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1000&color=F3B4DC&center=true&vCenter=true&width=600&height=40&lines=Let%27s+connect+and+talk+data+%F0%9F%93%8A;If+you+like+this+project%2C+give+it+a+star+%E2%AD%90;Thanks+for+visiting+%F0%9F%99%8F" alt="Live line"/>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=F3B4DC&center=true&vCenter=true&width=520&lines=If+you+like+this+project%2C+give+it+a+star!" alt="Star request"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EE9BCF,55:7C0E6A,100:280948&height=120&section=footer" alt="footer"/>
-
-</div>
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EE9BCF,55:7C0E6A,100:280948&height=120&section=footer" alt="footer" width="100%"/>
+</p>
