@@ -256,16 +256,6 @@ A table with order-level data: Category, Sub Category, Customer Name, Order Numb
 
 ---
 
-<a id="screenshots"></a>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Screenshots&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Screenshots"/>
-</div>
-
-> 📸 Add your screenshots in the `screenshots` folder and update the file names below.
-
-| Home Page | Sales Dashboard | Order Details |
-| :---: | :---: | :---: |
-| ![Home](screenshots/home.png) | ![Dashboard](screenshots/dashboard.png) | ![Orders](screenshots/orders.png) |
 
 ---
 
