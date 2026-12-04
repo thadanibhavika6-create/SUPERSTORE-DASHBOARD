@@ -2,7 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=250&section=header&text=SUPERSTORE%20SALES%20DASHBOARD&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Interactive%20Power%20BI%20Report&descSize=22&descAlignY=60" alt="Superstore Sales Dashboard"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F3B4DC&center=true&vCenter=true&width=780&height=50&lines=Track+Sales%2C+Profit%2C+Quantity+and+Discount;Explore+performance+by+Category+and+Region;Filter+everything+with+interactive+slicers;From+raw+data+to+powerful+insights" alt="Typing animation"/>
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-922B74?style=for-the-badge)
