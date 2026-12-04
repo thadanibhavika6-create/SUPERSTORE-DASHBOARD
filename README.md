@@ -2,14 +2,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=250&section=header&text=SUPERSTORE%20SALES%20DASHBOARD&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Interactive%20Power%20BI%20Report&descSize=22&descAlignY=60" alt="Superstore Sales Dashboard"/>
 
-
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-922B74?style=for-the-badge)
 ![Data Visualization](https://img.shields.io/badge/Data%20Visualization-E669B9?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
 
 <br/>
-
 
 </div>
 
@@ -21,7 +19,11 @@
 
 An interactive **Sales Dashboard built in Microsoft Power BI** on the popular **Superstore** sample dataset, designed with a bold **dark purple and pink theme**.
 
-It helps a business user answer questions like:
+### 🎯 Objective
+
+Give a business user a **single, clean view** of sales performance, so they can quickly spot what is selling, where profit is coming from, and how discounts affect the numbers, without digging through raw rows.
+
+### ❓ Questions this dashboard answers
 
 - 💰 How much **revenue** and **profit** are we generating?
 - 🛒 Which **product categories** sell the most?
@@ -44,6 +46,24 @@ It helps a business user answer questions like:
   </tr>
 </table>
 
+| KPI | What it means |
+| --- | --- |
+| **Total Sale** | Sum of all sales value in the current filter |
+| **Total Profit** | Sum of profit after costs |
+| **Total Quantity** | Total units sold |
+| **Average of Discount** | Mean discount rate applied (0.16 means about 16%) |
+
+---
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Key%20Insights&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Key Insights"/>
+</div>
+
+- 🌍 **West** is the most profitable region (**66K**), followed by **East** (50K), **South** (38K) and **Central** (25K).
+- 🛒 **Furniture** leads in sales, then **Office Supplies**, with **Technology** in third place.
+- 🏷️ The average discount is about **16%**, a useful number to watch against profit.
+- 💡 **Idea to explore next:** compare profit **margin** (not just profit) by region and category to see where discounts hurt most.
+
 ---
 
 <div align="center">
@@ -57,11 +77,6 @@ It helps a business user answer questions like:
 | ⬅️ **Left, bottom** | **Region** slicer (list) | Central, East, South, West |
 | ⏺️ **Center** | Bar chart | **Sum of Sale by Category** |
 | ➡️ **Right** | Bar chart | **Sum of Profit by Region** |
-
-### 🔍 What the charts show
-
-- 🌍 **West** is the most profitable region (**66K**), followed by **East** (50K), **South** (38K) and **Central** (25K).
-- 🛒 **Furniture** leads in sales, then **Office Supplies**, with **Technology** in third place.
 
 ---
 
@@ -80,6 +95,18 @@ The report contains **3 pages**:
 ---
 
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Screenshots&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Screenshots"/>
+</div>
+
+> 📸 Add your screenshots in the `screenshots` folder and update the file names below.
+
+| Home Page | Sales Dashboard | Order Details |
+| :---: | :---: | :---: |
+| ![Home](screenshots/home.png) | ![Dashboard](screenshots/dashboard.png) | ![Orders](screenshots/orders.png) |
+
+---
+
+<div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Dataset&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Dataset"/>
 </div>
 
@@ -89,6 +116,23 @@ The report contains **3 pages**:
 | **Fields used** | Sales, Profit, Quantity, Discount, Category, Sub Category, Region, Customer Name, Order Number, Shipping Date, Ship Mode |
 
 > 🔎 The Sales Dashboard page has a filter on **Ship Mode** (*Second Class* and *Standard Class*), so the numbers shown reflect those two shipping modes.
+
+---
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Project%20Workflow&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Project Workflow"/>
+</div>
+
+```
+📥 Load data  ➜  🧹 Clean & shape (Power Query)  ➜  🧩 Model  ➜  🧮 DAX measures  ➜  🎨 Design visuals  ➜  🔗 Add interactivity
+```
+
+1. **Load** the Superstore data into Power BI Desktop
+2. **Clean** it in Power Query (data types, headers, nulls)
+3. **Model** the table and prepare fields
+4. **Create measures** with DAX for Sales, Profit, Quantity and Discount
+5. **Design** the pages with the dark purple and pink theme
+6. **Add slicers** and cross-filtering for interaction
 
 ---
 
@@ -150,6 +194,30 @@ Dark purple background with flowing magenta waves, translucent KPI cards with ou
 - **Data modelling and data cleaning**
 - **Dashboard design and storytelling**
 - **Interactive visuals** (slicers, cross-filtering)
+
+---
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=What%20I%20Learned&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="What I Learned"/>
+</div>
+
+- 🧮 Writing **DAX measures** for totals and averages
+- 🎨 Designing a dashboard with a **consistent theme** and clear layout
+- 🔗 Using **slicers and cross-filtering** to make reports interactive
+- 📖 Presenting numbers as a **story**, not just a table
+
+---
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Future%20Improvements&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Future Improvements"/>
+</div>
+
+- [ ] Add a **Year / Month trend line** for sales and profit
+- [ ] Add **Top 10 customers** and **Top 10 sub-categories** visuals
+- [ ] Add a **profit margin %** KPI
+- [ ] Add a **map visual** by state or region
+- [ ] Remove the Ship Mode filter or add a Ship Mode slicer for full data view
+- [ ] Publish to **Power BI Service** and share a live link
 
 ---
 
