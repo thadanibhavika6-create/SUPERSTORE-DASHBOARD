@@ -203,7 +203,8 @@ The report contains **3 pages**:
 
 Landing page of the report with an image and buttons.
 
-![Home Page](screenshots/home.png)
+[CLICK HERE VIEW HOME PAGE](<img width="556" height="335" alt="image" src="https://github.com/user-attachments/assets/db4030f8-f641-4655-982c-d227ccdeee31" />)
+
 
 ### 📈 2. Sales Dashboard
 
