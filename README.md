@@ -210,13 +210,15 @@ Landing page of the report with an image and buttons.
 
 KPI cards, Category and Region slicers, and two bar charts.
 
-![Sales Dashboard](screenshots/dashboard.png)
+<img width="590" height="334" alt="image" src="https://github.com/user-attachments/assets/8ab53f14-c93b-4830-9ef5-db8417691420" />
+
 
 ### 🧾 3. Order Details
 
 Order-level table: Category, Sub Category, Customer Name, Order Number, Shipping Date, Sales, Profit, Quantity.
 
-![Order Details](screenshots/orders.png)
+
+<img width="591" height="335" alt="image" src="https://github.com/user-attachments/assets/51d1cc57-f658-4745-9922-5d72ca0fc9a0" />
 
 ---
 
