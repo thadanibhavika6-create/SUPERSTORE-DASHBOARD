@@ -13,6 +13,40 @@
 
 ---
 
+## 📑 Table of Contents
+
+1. 📖 [Overview](#overview)
+2. ✨ [Project Highlights](#project-highlights)
+3. ❓ [Problem Statement](#problem-statement)
+4. 📊 [Key Metrics](#key-metrics)
+5. 🔍 [Key Insights](#key-insights)
+6. 💡 [Business Recommendations](#business-recommendations)
+7. 🧩 [Dashboard Layout](#dashboard-layout)
+8. 🖼️ [Visual by Visual Explanation](#visual-by-visual-explanation)
+9. 📄 [Dashboard Pages](#dashboard-pages)
+10. 🚶 [Page by Page Walkthrough](#page-by-page-walkthrough)
+11. 📸 [Screenshots](#screenshots)
+12. 🗂️ [Dataset](#dataset)
+13. 📚 [Data Dictionary](#data-dictionary)
+14. 🧹 [Data Cleaning Checklist](#data-cleaning-checklist)
+15. 🔄 [Project Workflow](#project-workflow)
+16. 🧮 [DAX Measures](#dax-measures)
+17. 🪜 [Step by Step Build Guide](#step-by-step-build-guide)
+18. 🖱️ [Interactivity](#interactivity)
+19. 🎨 [Design and Theme](#design-and-theme)
+20. 🚀 [How to Open This Project](#how-to-open-this-project)
+21. 🛠️ [Tools and Skills](#tools-and-skills)
+22. 🎓 [What I Learned](#what-i-learned)
+23. 🔮 [Future Improvements](#future-improvements)
+24. ⚠️ [Limitations](#limitations)
+25. 🙋 [FAQ](#faq)
+26. 🤝 [Contributing and Feedback](#contributing-and-feedback)
+27. 🙏 [Acknowledgements](#acknowledgements)
+28. 👩‍💻 [Author](#author)
+
+---
+
+<a id="overview"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Overview&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Overview"/>
 </div>
@@ -33,6 +67,40 @@ Give a business user a **single, clean view** of sales performance, so they can 
 
 ---
 
+<a id="project-highlights"></a>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Project%20Highlights&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Project Highlights"/>
+</div>
+
+| ✨ Highlight | Details |
+| --- | --- |
+| 🎨 **Custom theme** | Dark purple background, magenta waves and pink visuals, so the report looks different from default Power BI |
+| 📊 **4 KPI cards** | Sale, Profit, Quantity and Discount visible at the very first glance |
+| 🎛️ **2 slicers** | Filter the whole page by Category and Region |
+| 🔗 **Cross-filtering** | Click any bar and the other visuals respond |
+| 🧾 **Order-level drill** | A separate page with a full order table for detailed checking |
+| 🧭 **Easy navigation** | Home page with buttons and page tabs at the bottom |
+
+---
+
+<a id="problem-statement"></a>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Problem%20Statement&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Problem Statement"/>
+</div>
+
+A retail business collects thousands of order rows, but rows alone do not tell a story. Managers need quick answers:
+
+1. **Are we making money?** (Total Sale vs Total Profit)
+2. **What is driving sales?** (Category performance)
+3. **Where is profit strongest or weakest?** (Region performance)
+4. **Are we giving too many discounts?** (Average Discount)
+5. **Can I check a specific order?** (Order Details page)
+
+This dashboard turns raw Superstore data into **one interactive report** that answers all five questions in a few clicks.
+
+---
+
+<a id="key-metrics"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Key%20Metrics&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Key Metrics"/>
 </div>
@@ -55,6 +123,7 @@ Give a business user a **single, clean view** of sales performance, so they can 
 
 ---
 
+<a id="key-insights"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Key%20Insights&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Key Insights"/>
 </div>
@@ -66,6 +135,24 @@ Give a business user a **single, clean view** of sales performance, so they can 
 
 ---
 
+<a id="business-recommendations"></a>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Business%20Recommendations&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Business Recommendations"/>
+</div>
+
+> 💡 These are suggestions based on the numbers in this dashboard. Always confirm with more analysis before acting.
+
+| # | Observation | Suggested action |
+| :---: | --- | --- |
+| 1 | **West** earns the highest profit (66K) | Study what works in West (products, customers, pricing) and try to repeat it elsewhere |
+| 2 | **Central** earns the lowest profit (25K) | Check discounts, product mix and shipping cost in Central to find the reason |
+| 3 | **Furniture** leads in sales | Keep stock strong, but check profit per sale, because high sales do not always mean high profit |
+| 4 | **Technology** is third in sales | Look for growth chances such as bundles or promotions |
+| 5 | Average discount is about **16%** | Test whether lower discounts can keep sales steady and improve profit |
+
+---
+
+<a id="dashboard-layout"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Dashboard%20Layout&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Dashboard Layout"/>
 </div>
@@ -80,6 +167,32 @@ Give a business user a **single, clean view** of sales performance, so they can 
 
 ---
 
+<a id="visual-by-visual-explanation"></a>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Visual%20by%20Visual%20Explanation&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Visual by Visual Explanation"/>
+</div>
+
+### 1️⃣ KPI Cards (Top Row)
+Four cards that show the overall health of the business. They change when you use a slicer, so you can see numbers for one category or one region.
+
+### 2️⃣ Category Slicer (Left, Top)
+Tile-style buttons: **Select all, Office Supplies, Furniture, Technology**. Click a tile to filter the full page by that category.
+
+### 3️⃣ Region Slicer (Left, Bottom)
+A list with **Central, East, South, West**. Pick one or more regions to focus on.
+
+### 4️⃣ Sum of Sale by Category (Center)
+A bar chart comparing sales across the three categories. Best for answering "what sells the most?"
+
+### 5️⃣ Sum of Profit by Region (Right)
+A bar chart comparing profit across regions. Best for answering "where do we earn the most?"
+
+### 💡 Tip for viewers
+Click a bar in one chart and watch the other visuals update. Click the same bar again to clear the filter.
+
+---
+
+<a id="dashboard-pages"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Dashboard%20Pages&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Dashboard Pages"/>
 </div>
@@ -94,6 +207,41 @@ The report contains **3 pages**:
 
 ---
 
+<a id="page-by-page-walkthrough"></a>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Page%20by%20Page%20Walkthrough&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Page by Page Walkthrough"/>
+</div>
+
+<details>
+<summary><b>🏠 Page 1: Home Page</b></summary>
+
+<br/>
+
+The landing page of the report. It has a clean image and buttons that take you to the other pages. Think of it as the cover page of a book.
+
+</details>
+
+<details>
+<summary><b>📈 Page 2: Sales Dashboard</b></summary>
+
+<br/>
+
+The main page. It has the 4 KPI cards, the Category and Region slicers, and two bar charts. Use the slicers to filter and the charts to compare.
+
+</details>
+
+<details>
+<summary><b>🧾 Page 3: Order Details</b></summary>
+
+<br/>
+
+A table with order-level data: Category, Sub Category, Customer Name, Order Number, Shipping Date, Sales, Profit and Quantity. Use it when you want to check one specific order or customer.
+
+</details>
+
+---
+
+<a id="screenshots"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Screenshots&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Screenshots"/>
 </div>
@@ -106,6 +254,7 @@ The report contains **3 pages**:
 
 ---
 
+<a id="dataset"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Dataset&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Dataset"/>
 </div>
@@ -119,6 +268,42 @@ The report contains **3 pages**:
 
 ---
 
+<a id="data-dictionary"></a>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Data%20Dictionary&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Data Dictionary"/>
+</div>
+
+| Field | Meaning |
+| --- | --- |
+| **Sales** | Money earned from the order |
+| **Profit** | Money left after costs (can be negative for loss-making orders) |
+| **Quantity** | Number of units sold in the order |
+| **Discount** | Discount applied on the order (0.16 means about 16%) |
+| **Category** | Main product group: Furniture, Office Supplies or Technology |
+| **Sub Category** | Smaller product group inside a category |
+| **Region** | Sales region: Central, East, South or West |
+| **Customer Name** | Name of the customer who placed the order |
+| **Order Number** | Unique ID of the order |
+| **Shipping Date** | Date on which the order was shipped |
+| **Ship Mode** | Shipping method, such as Second Class or Standard Class |
+
+---
+
+<a id="data-cleaning-checklist"></a>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Data%20Cleaning%20Checklist&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Data Cleaning Checklist"/>
+</div>
+
+- [x] Check that **column names** are clear and consistent
+- [x] Set correct **data types** (numbers for Sales, Profit, Quantity, Discount; date for Shipping Date)
+- [x] Check for **blank or null** values
+- [x] Remove **duplicate** rows if any
+- [x] Keep only the **fields needed** for the dashboard
+- [x] Make sure **Category and Region** values have no spelling differences
+
+---
+
+<a id="project-workflow"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Project%20Workflow&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Project Workflow"/>
 </div>
@@ -136,6 +321,71 @@ The report contains **3 pages**:
 
 ---
 
+<a id="dax-measures"></a>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=DAX%20Measures&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="DAX Measures"/>
+</div>
+
+> 🧮 Sample measures for this type of dashboard. Change the table and column names to match your own data model.
+
+```DAX
+Total Sale = SUM ( Superstore[Sales] )
+
+Total Profit = SUM ( Superstore[Profit] )
+
+Total Quantity = SUM ( Superstore[Quantity] )
+
+Average of Discount = AVERAGE ( Superstore[Discount] )
+
+Profit Margin % = DIVIDE ( [Total Profit], [Total Sale] )
+```
+
+| Measure | Why it is used |
+| --- | --- |
+| `SUM` | Adds up values for totals (Sale, Profit, Quantity) |
+| `AVERAGE` | Finds the mean discount |
+| `DIVIDE` | Safe division that avoids divide-by-zero errors |
+
+---
+
+<a id="step-by-step-build-guide"></a>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Step%20by%20Step%20Build%20Guide&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Step by Step Build Guide"/>
+</div>
+
+**Step 1: Get data**
+Open Power BI Desktop, click **Home → Get data**, and load the Superstore file.
+
+**Step 2: Clean data**
+Open **Transform data** (Power Query). Fix data types, remove blanks and keep only needed columns. Click **Close & Apply**.
+
+**Step 3: Create measures**
+In the **Data** pane, click **New measure** and write the DAX for Sale, Profit, Quantity and Discount.
+
+**Step 4: Add KPI cards**
+Insert four **Card** visuals and drop one measure into each.
+
+**Step 5: Add slicers**
+Insert two **Slicer** visuals: one with Category (tile style) and one with Region (list style).
+
+**Step 6: Add charts**
+Insert a **Bar chart** with Category and Sale, and another with Region and Profit.
+
+**Step 7: Add the Order Details page**
+Create a new page, insert a **Table** visual and add the order fields.
+
+**Step 8: Apply the theme**
+Set the dark purple background, add the wave image, and use pink colors for slicers and bars.
+
+**Step 9: Add navigation**
+Add buttons on the Home page and link them to the other pages.
+
+**Step 10: Test**
+Click every slicer and chart to confirm that all visuals filter correctly.
+
+---
+
+<a id="interactivity"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Interactivity&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Interactivity"/>
 </div>
@@ -147,6 +397,7 @@ The report contains **3 pages**:
 
 ---
 
+<a id="design-and-theme"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Design%20and%20Theme&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Design and Theme"/>
 </div>
@@ -164,6 +415,7 @@ Dark purple background with flowing magenta waves, translucent KPI cards with ou
 
 ---
 
+<a id="how-to-open-this-project"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=How%20to%20Open%20This%20Project&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="How to Open This Project"/>
 </div>
@@ -185,6 +437,7 @@ Dark purple background with flowing magenta waves, translucent KPI cards with ou
 
 ---
 
+<a id="tools-and-skills"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Tools%20and%20Skills&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Tools and Skills"/>
 </div>
@@ -197,6 +450,7 @@ Dark purple background with flowing magenta waves, translucent KPI cards with ou
 
 ---
 
+<a id="what-i-learned"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=What%20I%20Learned&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="What I Learned"/>
 </div>
@@ -208,6 +462,7 @@ Dark purple background with flowing magenta waves, translucent KPI cards with ou
 
 ---
 
+<a id="future-improvements"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Future%20Improvements&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Future Improvements"/>
 </div>
@@ -221,6 +476,89 @@ Dark purple background with flowing magenta waves, translucent KPI cards with ou
 
 ---
 
+<a id="limitations"></a>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Limitations&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Limitations"/>
+</div>
+
+- ⚠️ The Sales Dashboard page is filtered to **Second Class** and **Standard Class** shipping only, so it does not show all orders
+- ⚠️ No **time trend** visual yet, so you cannot see growth month by month
+- ⚠️ Only **Region** and **Category** are available as slicers
+- ⚠️ Uses a **sample dataset**, so results are for practice and not real business decisions
+
+---
+
+<a id="faq"></a>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=FAQ&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="FAQ"/>
+</div>
+
+<details>
+<summary><b>Do I need Power BI Pro to open this?</b></summary>
+
+<br/>
+
+No. The free **Power BI Desktop** is enough to open the `.pbix` file.
+
+</details>
+
+<details>
+<summary><b>Can I open it on Mac?</b></summary>
+
+<br/>
+
+Power BI Desktop works only on Windows. On Mac you can use a Windows virtual machine or the Power BI web service.
+
+</details>
+
+<details>
+<summary><b>Why do my numbers look different from the README?</b></summary>
+
+<br/>
+
+The dashboard has a Ship Mode filter. If it is changed or removed, the totals will change.
+
+</details>
+
+<details>
+<summary><b>Can I use this as a template for my own project?</b></summary>
+
+<br/>
+
+Yes, you can learn from the layout and ideas. Please give credit by linking back to this repository.
+
+</details>
+
+---
+
+<a id="contributing-and-feedback"></a>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Contributing%20and%20Feedback&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Contributing and Feedback"/>
+</div>
+
+Suggestions are welcome! 🙌
+
+1. **Fork** this repository
+2. Create a branch: `git checkout -b feature/my-idea`
+3. Make your changes and commit them
+4. Open a **Pull Request**
+
+You can also open an **Issue** if you find a mistake or have an idea.
+
+---
+
+<a id="acknowledgements"></a>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Acknowledgements&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Acknowledgements"/>
+</div>
+
+- 🛒 **Superstore** sample dataset, widely used for learning data analysis
+- 📊 **Microsoft Power BI** for the tools and learning resources
+- 🎨 **Capsule Render** and **Shields.io** for the README banners and badges
+
+---
+
+<a id="author"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:280948,55:7C0E6A,100:EE9BCF&height=110&section=header&text=Author&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" alt="Author"/>
 </div>
