@@ -10,7 +10,6 @@
 
 <br/>
 
-<img src="screenshots/sales-dashboard.png" alt="Superstore Sales Dashboard preview" width="100%"/>
 
 </div>
 
