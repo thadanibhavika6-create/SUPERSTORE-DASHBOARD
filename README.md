@@ -199,11 +199,23 @@ Click a bar in one chart and watch the other visuals update. Click the same bar 
 
 The report contains **3 pages**:
 
-| # | Page | Description |
-| :---: | --- | --- |
-| 1 | 🏠 **Home page** | Landing page of the report with an image and buttons |
-| 2 | 📈 **Sales Dashboard** | KPI cards, Category and Region slicers, and two bar charts |
-| 3 | 🧾 **Order Details** | Order-level table: Category, Sub Category, Customer Name, Order Number, Shipping Date, Sales, Profit, Quantity |
+### 🏠 1. Home Page
+
+Landing page of the report with an image and buttons.
+
+![Home Page](screenshots/home.png)
+
+### 📈 2. Sales Dashboard
+
+KPI cards, Category and Region slicers, and two bar charts.
+
+![Sales Dashboard](screenshots/dashboard.png)
+
+### 🧾 3. Order Details
+
+Order-level table: Category, Sub Category, Customer Name, Order Number, Shipping Date, Sales, Profit, Quantity.
+
+![Order Details](screenshots/orders.png)
 
 ---
 
